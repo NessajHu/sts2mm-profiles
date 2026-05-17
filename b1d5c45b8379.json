@@ -1,0 +1,59 @@
+{
+  "name": "My",
+  "game_version": null,
+  "created_by": "NessajHu",
+  "mods": [
+    {
+      "name": "RemoveMultiplayerPlayerLimit",
+      "version": "0.1.7",
+      "source": null,
+      "hash": "b91ac9b59956d06e864a94c2fd04217eb5d8f4471688ebfe4069148e0f55c1fc",
+      "files": [
+        "RemoveMultiplayerPlayerLimit\\config.ini",
+        "RemoveMultiplayerPlayerLimit\\RemoveMultiplayerPlayerLimit.dll",
+        "RemoveMultiplayerPlayerLimit\\RemoveMultiplayerPlayerLimit.json",
+        "RemoveMultiplayerPlayerLimit\\RemoveMultiplayerPlayerLimit.pck"
+      ],
+      "folder_name": "RemoveMultiplayerPlayerLimit",
+      "mod_id": "RemoveMultiplayerPlayerLimit",
+      "enabled": true,
+      "bundle_url": "https://github.com/NessajHu/sts2mm-profiles/releases/download/bundles/RemoveMultiplayerPlayerLimit_v0.1.7.zip",
+      "bundle_sha256": "e1bef649f429fe73a9de337e08d7841d6ae051cbe00e1573ceed33329fb73e6a"
+    },
+    {
+      "name": "伤害计量器",
+      "version": "0.2.0",
+      "source": null,
+      "hash": "2a3a826e0725b5fdb54f6574ea62a6af3d8b9ce0d7fc065ccb2184b84a87c468",
+      "files": [
+        "伤害计量器\\DamageMeter.dll",
+        "伤害计量器\\DamageMeter.json",
+        "伤害计量器\\DamageMeter.pck"
+      ],
+      "folder_name": "伤害计量器",
+      "mod_id": "DamageMeter",
+      "enabled": true,
+      "bundle_url": "https://github.com/NessajHu/sts2mm-profiles/releases/download/bundles/______v0.2.0.zip",
+      "bundle_sha256": "b07053d5aa20b422d4da7671ff877b8fc97bfb4f9de34b9a6813fb24987ddc09"
+    },
+    {
+      "name": "海克斯符文",
+      "version": "0.5.5",
+      "source": null,
+      "hash": "31a625dba48dfc6de34553e2392a1a83af26035ff7b90d14d574c0c72f94e5fa",
+      "files": [
+        "HextechRunes\\HextechRunes.dll",
+        "HextechRunes\\HextechRunes.json",
+        "HextechRunes\\HextechRunes.pck"
+      ],
+      "folder_name": "HextechRunes",
+      "mod_id": "HextechRunes",
+      "enabled": true,
+      "bundle_url": "https://github.com/NessajHu/sts2mm-profiles/releases/download/bundles/______v0.5.5.zip",
+      "bundle_sha256": "12e54887b05e8eb4158572bbc3595f93cc2c765c29cfdb661a0973c2cca613e5"
+    }
+  ],
+  "created_at": "2026-05-17T06:36:03.459150700Z",
+  "updated_at": "2026-05-17T06:36:16.134085900Z",
+  "public": true
+}
